@@ -11,6 +11,21 @@ export interface ExperienceItem {
 
 export const experienceItems: ExperienceItem[] = [
   {
+    slug: "mipl-unity-development-intern",
+    company: "Maharshi Industries Private Limited",
+    role: "Unity Development Intern",
+    shortDescription: "Simulations for Government Organisations in XR with Unity...",
+    period: "Nov 2026 - Present",
+    type: "Internship",
+    overview:
+      "Developing immersive XR simulations for government organisations using Unity and C#. Built modular VR architecture across multiple training modules, implementing a Singleton and Event Bus layer to manage 10+ lifecycle events, 20+ ScriptableObject assets, and 20+ drill steps. Engineered an asynchronous VR readiness loader with GPU warmup, audio preloading, and synchronised scene transitions to eliminate startup stalls on Meta Quest 3. Also optimised three URP environments through static batching, shared materials, and baked lighting to improve rendering efficiency and maintain performance on standalone VR hardware.",
+    achievements: [
+      "Built a Singleton and Event Bus layer across 3 VR modules, managing 10+ lifecycle events, 20+ ScriptableObject assets, and 20+ drill steps.",
+      "Engineered an async VR readiness loader with 4-frame GPU warmup, audio preloading, and 0.3s post-fade sync, eliminating Quest 3 startup stalls.",
+      "Optimized 3 URP VR environments using static batching, shared materials, and baked lighting to minimize per-frame batches and triangle counts."
+    ],
+  },
+  {
     slug: "iiti-drishti-cps-foundation-project-intern",
     company: "IITI Drishti CPS Foundation, IIT Indore",
     role: "Project Intern (AR/VR)",
