@@ -6,6 +6,21 @@ export const metadata: Metadata = {
   title: "Skills & Expertise",
   description:
     "Core programming languages, XR, spatial computing, full stack development, and systems engineering concepts.",
+  alternates: {
+    canonical: "/skills",
+  },
+  openGraph: {
+    title: "Skills & Expertise | Bhargav Gajare",
+    description:
+      "Core programming languages, XR, spatial computing, full stack development, and systems engineering concepts.",
+    url: "/skills",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Skills & Expertise | Bhargav Gajare",
+    description:
+      "Core programming languages, XR, spatial computing, full stack development, and systems engineering concepts.",
+  },
 };
 
 export default function SkillsPage() {

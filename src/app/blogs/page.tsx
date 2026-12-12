@@ -5,6 +5,21 @@ export const metadata: Metadata = {
   title: "Blogs & Insights",
   description:
     "Technical articles and deep dives on systems engineering, XR optimization, and runtime performance.",
+  alternates: {
+    canonical: "/blogs",
+  },
+  openGraph: {
+    title: "Blogs & Insights | Bhargav Gajare",
+    description:
+      "Technical articles and deep dives on systems engineering, XR optimization, and runtime performance.",
+    url: "/blogs",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blogs & Insights | Bhargav Gajare",
+    description:
+      "Technical articles and deep dives on systems engineering, XR optimization, and runtime performance.",
+  },
 };
 
 export default function BlogsPage() {

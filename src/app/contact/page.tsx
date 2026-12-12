@@ -5,7 +5,22 @@ import { ContactContent } from "@/components/ContactContent";
 export const metadata: Metadata = {
   title: "Get In Touch",
   description:
-    "Contact Bhargav Gajare for spatial systems architecture, runtime engineering, and technical collaborations.",
+    "Contact Bhargav Gajare for spatial systems architecture, runtime engineering, custom web applications, and select client projects.",
+  alternates: {
+    canonical: "/contact",
+  },
+  openGraph: {
+    title: "Get In Touch | Bhargav Gajare",
+    description:
+      "Contact Bhargav Gajare for spatial systems architecture, runtime engineering, custom web applications, and select client projects.",
+    url: "/contact",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Get In Touch | Bhargav Gajare",
+    description:
+      "Contact Bhargav Gajare for spatial systems architecture, runtime engineering, custom web applications, and select client projects.",
+  },
 };
 
 export default function ContactPage() {

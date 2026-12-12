@@ -6,6 +6,21 @@ export const metadata: Metadata = {
   title: "Experience & Leadership",
   description:
     "Engineering work history, technical seminars, XR workshops, and leadership roles by Bhargav Gajare.",
+  alternates: {
+    canonical: "/experience",
+  },
+  openGraph: {
+    title: "Experience & Leadership | Bhargav Gajare",
+    description:
+      "Engineering work history, technical seminars, XR workshops, and leadership roles by Bhargav Gajare.",
+    url: "/experience",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Experience & Leadership | Bhargav Gajare",
+    description:
+      "Engineering work history, technical seminars, XR workshops, and leadership roles by Bhargav Gajare.",
+  },
 };
 
 export default function ExperiencePage() {

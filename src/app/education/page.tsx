@@ -6,6 +6,21 @@ export const metadata: Metadata = {
   title: "Education",
   description:
     "Academic background, degrees, coursework, and scholastic honors by Bhargav Gajare.",
+  alternates: {
+    canonical: "/education",
+  },
+  openGraph: {
+    title: "Education | Bhargav Gajare",
+    description:
+      "Academic background, degrees, coursework, and scholastic honors by Bhargav Gajare.",
+    url: "/education",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Education | Bhargav Gajare",
+    description:
+      "Academic background, degrees, coursework, and scholastic honors by Bhargav Gajare.",
+  },
 };
 
 export default function EducationPage() {

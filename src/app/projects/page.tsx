@@ -6,6 +6,21 @@ export const metadata: Metadata = {
   title: "Projects",
   description:
     "Detailed engineering architecture, challenges, and solutions across spatial computing and systems projects.",
+  alternates: {
+    canonical: "/projects",
+  },
+  openGraph: {
+    title: "Projects | Bhargav Gajare",
+    description:
+      "Detailed engineering architecture, challenges, and solutions across spatial computing and systems projects.",
+    url: "/projects",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Projects | Bhargav Gajare",
+    description:
+      "Detailed engineering architecture, challenges, and solutions across spatial computing and systems projects.",
+  },
 };
 
 export default function ProjectsPage() {
