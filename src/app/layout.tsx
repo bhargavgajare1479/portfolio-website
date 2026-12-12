@@ -4,12 +4,11 @@ import { SmoothScroll } from "@/components/SmoothScroll";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { SITE_URL } from "@/lib/site";
 import "./globals.css";
 
-const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://bhargavgajare.com";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(baseUrl),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "Bhargav Gajare | XR, Runtime & Systems Engineer",
     template: "%s | Bhargav Gajare",
@@ -32,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: baseUrl,
+    url: SITE_URL,
     siteName: "Bhargav Gajare",
     title: "Bhargav Gajare | XR, Runtime & Systems Engineer",
     description:

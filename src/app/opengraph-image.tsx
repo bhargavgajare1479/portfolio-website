@@ -1,4 +1,5 @@
 import { ImageResponse } from "next/og";
+import { SITE_HOSTNAME } from "@/lib/site";
 
 export const alt = "Bhargav Gajare | XR, Runtime & Systems Engineer | HCI Enthusiast";
 export const size = {
@@ -117,7 +118,7 @@ export default async function Image() {
             )}
           </div>
           <div style={{ fontSize: 18, fontWeight: 700, color: "#71717a" }}>
-            bhargavsg.vercel.app
+            {SITE_HOSTNAME}
           </div>
         </div>
       </div>
