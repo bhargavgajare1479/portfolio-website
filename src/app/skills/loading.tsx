@@ -9,7 +9,7 @@ export default function SkillsLoading() {
 
       <div className="w-full space-y-16">
         {[1, 2, 3].map((i) => (
-          <div key={i} className="border-t border-zinc-200 dark:border-zinc-800 pt-12 first:border-t-0 first:pt-0 space-y-6">
+          <div key={i} className="border-t border-foreground/15 pt-12 first:border-t-0 first:pt-0 space-y-6">
             <div className="space-y-3">
               <Skeleton className="h-10 w-64" />
               <Skeleton className="h-6 w-full max-w-xl" />

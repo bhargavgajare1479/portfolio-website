@@ -7,15 +7,15 @@ export function ProjectsContent() {
       {projects.map((project) => (
         <div
           key={project.slug}
-          className="border-t border-zinc-200 dark:border-zinc-800 pt-10 first:border-t-0 first:pt-0"
+          className="border-t border-foreground/15 pt-10 first:border-t-0 first:pt-0"
         >
           {/* Header row: Title + Keywords on left, Action buttons on right */}
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
             <div>
-              <h2 className="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
+              <h2 className="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
                 {project.title}
               </h2>
-              <p className="text-base sm:text-lg font-normal text-zinc-600 dark:text-zinc-400 mt-1 tracking-wide">
+              <p className="text-base sm:text-lg font-normal text-foreground/65 mt-1 tracking-wide">
                 {project.keywords.join(" • ")}
               </p>
             </div>
@@ -28,7 +28,7 @@ export function ProjectsContent() {
                   rel="noopener noreferrer"
                   title="GitHub Repository"
                   aria-label={`GitHub repository for ${project.title}`}
-                  className="flex items-center justify-center w-9 h-9 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700 hover:text-black dark:hover:text-white transition-colors"
+                  className="flex items-center justify-center w-9 h-9 rounded-full bg-foreground/10 text-foreground/80 hover:bg-accent hover:text-accent-foreground transition-colors"
                 >
                   <FaGithub size={18} aria-hidden="true" />
                 </a>
@@ -40,7 +40,7 @@ export function ProjectsContent() {
                   rel="noopener noreferrer"
                   title="Demo Video"
                   aria-label={`Demo video for ${project.title}`}
-                  className="flex items-center justify-center w-9 h-9 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700 hover:text-black dark:hover:text-white transition-colors"
+                  className="flex items-center justify-center w-9 h-9 rounded-full bg-foreground/10 text-foreground/80 hover:bg-accent hover:text-accent-foreground transition-colors"
                 >
                   <FaVideo size={17} aria-hidden="true" />
                 </a>
@@ -52,7 +52,7 @@ export function ProjectsContent() {
                   rel="noopener noreferrer"
                   title="Live Demo"
                   aria-label={`Live demo for ${project.title}`}
-                  className="flex items-center justify-center w-9 h-9 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700 hover:text-black dark:hover:text-white transition-colors"
+                  className="flex items-center justify-center w-9 h-9 rounded-full bg-foreground/10 text-foreground/80 hover:bg-accent hover:text-accent-foreground transition-colors"
                 >
                   <FaExternalLinkAlt size={14} aria-hidden="true" />
                 </a>
@@ -64,7 +64,7 @@ export function ProjectsContent() {
                   rel="noopener noreferrer"
                   title="Research Paper"
                   aria-label={`Research paper for ${project.title}`}
-                  className="flex items-center justify-center w-9 h-9 rounded-full bg-zinc-100 dark:bg-zinc-800 text-zinc-700 dark:text-zinc-300 hover:bg-zinc-200 dark:hover:bg-zinc-700 hover:text-black dark:hover:text-white transition-colors"
+                  className="flex items-center justify-center w-9 h-9 rounded-full bg-foreground/10 text-foreground/80 hover:bg-accent hover:text-accent-foreground transition-colors"
                 >
                   <FaFilePdf size={17} aria-hidden="true" />
                 </a>
@@ -73,20 +73,20 @@ export function ProjectsContent() {
           </div>
 
           {/* Overview description */}
-          <p className="mt-4 text-base sm:text-lg font-normal text-zinc-700 dark:text-zinc-400 leading-relaxed">
+          <p className="mt-4 text-base sm:text-lg font-normal text-foreground/75 leading-relaxed">
             {project.description}
           </p>
 
           {/* Tech Stack section */}
           <div className="mt-6">
-            <h3 className="font-heading text-base sm:text-lg font-bold mb-3 text-zinc-900 dark:text-zinc-100 tracking-tight">
+            <h3 className="font-heading text-base sm:text-lg font-bold mb-3 text-foreground tracking-tight">
               Tech Stack
             </h3>
             <div className="flex flex-wrap gap-2">
               {project.techStack.map((tech) => (
                 <span
                   key={tech}
-                  className="px-3.5 py-1 text-xs sm:text-sm font-semibold rounded-full bg-zinc-200 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200"
+                  className="px-3.5 py-1 text-xs sm:text-sm font-semibold rounded-full bg-foreground/10 text-foreground"
                 >
                   {tech}
                 </span>
@@ -96,14 +96,14 @@ export function ProjectsContent() {
 
           {/* Engineering Challenges & Solutions section */}
           <div className="mt-6">
-            <h3 className="font-heading text-base sm:text-lg font-bold mb-3 text-zinc-900 dark:text-zinc-100 tracking-tight">
+            <h3 className="font-heading text-base sm:text-lg font-bold mb-3 text-foreground tracking-tight">
               Key Engineering Challenges & Solutions
             </h3>
             <ul className="list-disc pl-6 space-y-2">
               {project.challenges.map((challenge, i) => (
                 <li
                   key={i}
-                  className="text-sm sm:text-base font-normal text-zinc-700 dark:text-zinc-400 leading-relaxed"
+                  className="text-sm sm:text-base font-normal text-foreground/75 leading-relaxed"
                 >
                   {challenge}
                 </li>

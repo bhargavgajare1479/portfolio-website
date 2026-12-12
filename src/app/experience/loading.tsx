@@ -12,7 +12,7 @@ export default function ExperienceLoading() {
 
       <div className="w-full space-y-12">
         {[1, 2, 3].map((i) => (
-          <div key={i} className="border-t border-zinc-200 dark:border-zinc-800 pt-10 first:border-t-0 first:pt-0 space-y-4">
+          <div key={i} className="border-t border-foreground/15 pt-10 first:border-t-0 first:pt-0 space-y-4">
             <div className="flex items-center justify-between">
               <Skeleton className="h-10 w-64" />
               <Skeleton className="h-8 w-32 rounded-full" />

@@ -26,12 +26,12 @@ export const metadata: Metadata = {
 export default function SkillsPage() {
   return (
     <main className="flex-1 max-w-6xl mx-auto py-24 px-8 flex flex-col items-start w-full">
-      <Link href="/" className="mb-8 text-base font-medium text-zinc-500 hover:text-black dark:hover:text-white transition-colors">
+      <Link href="/" className="mb-8 text-base font-medium text-foreground/60 hover:text-foreground transition-colors">
         ← Back to Home
       </Link>
 
-      <h1 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-zinc-900 dark:text-zinc-100">Skills & Expertise</h1>
-      <p className="text-lg sm:text-xl font-normal text-zinc-700 dark:text-zinc-400 mb-16 max-w-2xl leading-relaxed">
+      <h1 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-foreground">Skills & Expertise</h1>
+      <p className="text-lg sm:text-xl font-normal text-foreground/75 mb-16 max-w-2xl leading-relaxed">
         An overview of core languages, spatial computing frameworks, full stack systems, DevOps tools, and architectural concepts.
       </p>
 

@@ -12,13 +12,13 @@ export function ExperienceContent() {
     <div className="w-full">
       {/* Horizontal Pill Selector */}
       <div className="flex items-center justify-start mb-12">
-        <div className="inline-flex p-1.5 rounded-full bg-zinc-100 dark:bg-zinc-800/80 border border-zinc-200 dark:border-zinc-700/60">
+        <div className="inline-flex p-1.5 rounded-full bg-foreground/5 border border-foreground/15">
           <button
             type="button"
             onClick={() => setActiveTab("work")}
             className={`px-6 py-2.5 rounded-full text-base sm:text-lg font-medium transition-all duration-300 cursor-pointer ${activeTab === "work"
-              ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 shadow-md"
-              : "text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100"
+              ? "bg-accent text-accent-foreground shadow-sm font-semibold"
+              : "text-foreground/65 hover:text-foreground"
               }`}
           >
             Full Time / Internships
@@ -27,8 +27,8 @@ export function ExperienceContent() {
             type="button"
             onClick={() => setActiveTab("sessions")}
             className={`px-6 py-2.5 rounded-full text-base sm:text-lg font-medium transition-all duration-300 cursor-pointer ${activeTab === "sessions"
-              ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-900 shadow-md"
-              : "text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100"
+              ? "bg-accent text-accent-foreground shadow-sm font-semibold"
+              : "text-foreground/65 hover:text-foreground"
               }`}
           >
             Sessions / Workshops
@@ -42,40 +42,40 @@ export function ExperienceContent() {
           {experienceItems.map((item: ExperienceItem) => (
             <div
               key={item.slug}
-              className="border-t border-zinc-200 dark:border-zinc-800 pt-10 first:border-t-0 first:pt-0"
+              className="border-t border-foreground/15 pt-10 first:border-t-0 first:pt-0"
             >
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                 <div>
-                  <h2 className="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
+                  <h2 className="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
                     {item.company}
                   </h2>
-                  <p className="text-lg sm:text-xl font-semibold text-zinc-800 dark:text-zinc-200 mt-1">
+                  <p className="text-lg sm:text-xl font-semibold text-foreground/85 mt-1">
                     {item.role}
                   </p>
                 </div>
                 <div className="flex items-center gap-3">
-                  <span className="px-3.5 py-1 text-xs sm:text-sm font-semibold rounded-full bg-zinc-200 dark:bg-zinc-800 text-zinc-800 dark:text-zinc-200">
+                  <span className="px-3.5 py-1 text-xs sm:text-sm font-semibold rounded-full bg-foreground/10 text-foreground">
                     {item.type}
                   </span>
-                  <span className="text-sm sm:text-base font-normal text-zinc-600 dark:text-zinc-400">
+                  <span className="text-sm sm:text-base font-normal text-foreground/65">
                     {item.period}
                   </span>
                 </div>
               </div>
 
-              <p className="mt-4 text-base sm:text-lg font-normal text-zinc-700 dark:text-zinc-400 leading-relaxed">
+              <p className="mt-4 text-base sm:text-lg font-normal text-foreground/75 leading-relaxed">
                 {item.overview}
               </p>
 
               <div className="mt-6">
-                <h3 className="font-heading text-base sm:text-lg font-bold mb-3 text-zinc-900 dark:text-zinc-100 tracking-tight">
+                <h3 className="font-heading text-base sm:text-lg font-bold mb-3 text-foreground tracking-tight">
                   Key Achievements & Responsibilities
                 </h3>
                 <ul className="list-disc pl-6 space-y-2">
                   {item.achievements.map((achievement, i) => (
                     <li
                       key={i}
-                      className="text-sm sm:text-base font-normal text-zinc-700 dark:text-zinc-400 leading-relaxed"
+                      className="text-sm sm:text-base font-normal text-foreground/75 leading-relaxed"
                     >
                       {achievement}
                     </li>
@@ -96,13 +96,13 @@ export function ExperienceContent() {
               className="first:pt-0"
             >
               {/* Title: [TYPE] Title */}
-              <h2 className="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
-                <span className="text-zinc-600 dark:text-zinc-400 font-semibold">[{item.type}]</span>{" "}
+              <h2 className="font-heading text-2xl sm:text-3xl font-bold tracking-tight text-foreground">
+                <span className="text-foreground/60 font-semibold">[{item.type}]</span>{" "}
                 {item.title}
               </h2>
 
               {/* Date */}
-              <p className="mt-1.5 text-sm sm:text-base text-zinc-600 dark:text-zinc-400 font-normal">
+              <p className="mt-1.5 text-sm sm:text-base text-foreground/65 font-normal">
                 {item.date}
               </p>
 
@@ -140,7 +140,7 @@ export function ExperienceContent() {
               )}
 
               {/* Description */}
-              <p className="mt-6 text-base sm:text-lg font-normal text-zinc-700 dark:text-zinc-400 leading-relaxed italic">
+              <p className="mt-6 text-base sm:text-lg font-normal text-foreground/75 leading-relaxed italic">
                 {item.description}
               </p>
 
@@ -150,7 +150,7 @@ export function ExperienceContent() {
                   href={item.linkedinPostLink}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 mt-4 text-sm sm:text-base font-normal text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors"
+                  className="inline-flex items-center gap-2 mt-4 text-sm sm:text-base font-normal text-foreground/65 hover:text-foreground transition-colors"
                 >
                   View on LinkedIn →
                 </a>

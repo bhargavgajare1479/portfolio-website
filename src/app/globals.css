@@ -5,6 +5,8 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
   --font-sans: var(--font-ibm-plex-serif);
   --font-serif: var(--font-ibm-plex-serif);
   --font-heading: var(--font-ibm-plex-serif);
@@ -12,13 +14,22 @@
 }
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #faf8f3;
+  --foreground: #08090b;
+  --accent: #cdf22b;
+  --accent-foreground: #08090b;
 }
 
 html.dark {
-  --background: #0a0a0a;
-  --foreground: #ededed;
+  --background: #08090b;
+  --foreground: #faf8f3;
+  --accent: #cdf22b;
+  --accent-foreground: #08090b;
+}
+
+::selection {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
 }
 
 body {
