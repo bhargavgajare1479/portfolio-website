@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     template: "%s | Bhargav Gajare",
   },
   description:
-    "Portfolio of Bhargav Gajare — XR, Unity, runtime and systems engineer specializing in low-level performance, spatial computing architectures, standalone VR optimization, and full-stack web applications.",
+    "Bhargav Gajare — XR, Unity & systems engineer building high-performance spatial computing, standalone VR optimization, and full-stack web apps.",
   keywords: [
     "Bhargav Gajare",
     "XR Engineer",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: SITE_URL,
     siteName: "Bhargav Gajare",
-    title: "Bhargav Gajare | XR, Runtime & Systems Engineer",
+    title: "Bhargav Gajare | XR, Runtime & Systems Engineer | HCI Enthusiast",
     description:
       "Explore projects, architecture case studies, and engineering achievements across spatial computing and systems programming.",
   },
