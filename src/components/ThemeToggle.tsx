@@ -17,7 +17,7 @@ export function ThemeToggle() {
   if (!mounted) {
     return (
       <button
-        className="p-2 rounded-md transition-colors text-zinc-500 opacity-70"
+        className="p-2 rounded-md transition-colors text-foreground/50 opacity-70"
         aria-label="Toggle theme"
         disabled
       >
@@ -29,7 +29,7 @@ export function ThemeToggle() {
   return (
     <button
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
-      className="p-2 rounded-md hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors text-zinc-500 hover:text-black dark:hover:text-white"
+      className="p-2 rounded-md hover:bg-foreground/10 transition-colors text-foreground/60 hover:text-foreground cursor-pointer"
       aria-label="Toggle theme"
     >
       {resolvedTheme === "dark" ? <MdLightMode size={18} /> : <MdDarkMode size={18} />}

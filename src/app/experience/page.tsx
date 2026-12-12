@@ -28,13 +28,13 @@ export default function ExperiencePage() {
     <main className="flex-1 max-w-6xl mx-auto py-24 px-8 flex flex-col items-start w-full">
       <Link
         href="/"
-        className="mb-8 text-base font-medium text-zinc-500 hover:text-black dark:hover:text-white transition-colors"
+        className="mb-8 text-base font-medium text-foreground/60 hover:text-foreground transition-colors"
       >
         ← Back to Home
       </Link>
 
-      <h1 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-zinc-900 dark:text-zinc-100">Experience & Leadership</h1>
-      <p className="text-lg sm:text-xl font-normal text-zinc-700 dark:text-zinc-400 mb-12 max-w-3xl leading-relaxed">
+      <h1 className="font-heading text-4xl sm:text-5xl font-bold tracking-tight mb-4 text-foreground">Experience & Leadership</h1>
+      <p className="text-lg sm:text-xl font-normal text-foreground/75 mb-12 max-w-3xl leading-relaxed">
         Explore my engineering work history across internships and full-time roles, alongside technical seminars, workshops, and faculty development programs.
       </p>
 

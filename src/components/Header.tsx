@@ -9,6 +9,13 @@ import { FaGithub, FaLinkedin, FaFileAlt, FaBars, FaTimes } from "react-icons/fa
 const RESUME_URL =
   "https://docs.google.com/document/d/14S3Kd3epOc1SCc7CW21R7p-ICucSNiFH/edit?usp=sharing&ouid=114721097828717507781&rtpof=true&sd=true";
 
+const NAV_LINKS = [
+  { href: "/experience", label: "Experience" },
+  { href: "/projects", label: "Projects" },
+  { href: "/blogs", label: "Blogs" },
+  { href: "/contact", label: "Contact" },
+];
+
 export function Header() {
   const pathname = usePathname();
   const isHome = pathname === "/";
@@ -37,43 +44,39 @@ export function Header() {
         <nav className="flex items-center gap-6 text-base sm:text-lg font-medium">
           {/* Desktop Navigation (Hidden on Tablet/Mobile) */}
           <div className="hidden lg:flex items-center gap-6">
-            {showSectionLinks && (
-              <>
-                <Link
-                  href="/experience"
-                  className="text-zinc-600 hover:text-black dark:text-zinc-400 dark:hover:text-white transition-colors font-sans"
-                >
-                  Experience
-                </Link>
-                <Link
-                  href="/projects"
-                  className="text-zinc-600 hover:text-black dark:text-zinc-400 dark:hover:text-white transition-colors font-sans"
-                >
-                  Projects
-                </Link>
-                <Link
-                  href="/blogs"
-                  className="text-zinc-600 hover:text-black dark:text-zinc-400 dark:hover:text-white transition-colors font-sans"
-                >
-                  Blogs
-                </Link>
-                <Link
-                  href="/contact"
-                  className="text-zinc-600 hover:text-black dark:text-zinc-400 dark:hover:text-white transition-colors font-sans"
-                >
-                  Contact
-                </Link>
-              </>
-            )}
+            {showSectionLinks &&
+              NAV_LINKS.map(({ href, label }) => {
+                const isActive = pathname === href || pathname.startsWith(`${href}/`);
+                return (
+                  <Link
+                    key={href}
+                    href={href}
+                    aria-current={isActive ? "page" : undefined}
+                    className={`inline-flex items-center gap-2 transition-colors font-sans ${
+                      isActive
+                        ? "text-foreground font-semibold"
+                        : "text-foreground/60 hover:text-foreground"
+                    }`}
+                  >
+                    {isActive && (
+                      <span
+                        className="h-1.5 w-1.5 rounded-full bg-accent ring-1 ring-foreground/20"
+                        aria-hidden="true"
+                      />
+                    )}
+                    {label}
+                  </Link>
+                );
+              })}
           </div>
 
-          <div className="hidden lg:flex items-center gap-3 border-l border-zinc-200 dark:border-zinc-800 pl-6 ml-2">
+          <div className="hidden lg:flex items-center gap-3 border-l border-foreground/15 pl-6 ml-2">
             <a
               href={RESUME_URL}
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Resume"
-              className="p-2 text-zinc-500 hover:text-black dark:hover:text-white transition-colors"
+              className="p-2 text-foreground/60 hover:text-foreground transition-colors"
             >
               <FaFileAlt size={18} />
             </a>
@@ -82,7 +85,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="p-2 text-zinc-500 hover:text-black dark:hover:text-white transition-colors"
+              className="p-2 text-foreground/60 hover:text-foreground transition-colors"
             >
               <FaGithub size={18} />
             </a>
@@ -91,7 +94,7 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="p-2 text-zinc-500 hover:text-black dark:hover:text-white transition-colors"
+              className="p-2 text-foreground/60 hover:text-foreground transition-colors"
             >
               <FaLinkedin size={18} />
             </a>
@@ -103,7 +106,7 @@ export function Header() {
             <ThemeToggle />
             <button
               type="button"
-              className="p-2 text-zinc-800 dark:text-zinc-200 focus:outline-none cursor-pointer"
+              className="p-2 text-foreground focus:outline-none cursor-pointer"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               aria-label="Toggle menu"
             >
@@ -115,38 +118,28 @@ export function Header() {
 
       {/* Mobile menu dropdown */}
       {mobileMenuOpen && (
-        <div className="lg:hidden mt-1 mb-4 p-3 rounded-2xl border border-zinc-200/80 dark:border-zinc-800/80 bg-white/95 dark:bg-zinc-900/95 backdrop-blur-md shadow-lg flex flex-col gap-1 animate-in fade-in slide-in-from-top-2 duration-200">
+        <div className="lg:hidden mt-1 mb-4 p-3 rounded-2xl border border-foreground/15 bg-background/95 backdrop-blur-md shadow-lg flex flex-col gap-1 animate-in fade-in slide-in-from-top-2 duration-200">
           {showSectionLinks && (
             <>
-              <Link
-                href="/experience"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center px-3.5 py-2.5 rounded-xl text-base font-medium text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800/60 transition-colors font-sans"
-              >
-                Experience
-              </Link>
-              <Link
-                href="/projects"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center px-3.5 py-2.5 rounded-xl text-base font-medium text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800/60 transition-colors font-sans"
-              >
-                Projects
-              </Link>
-              <Link
-                href="/blogs"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center px-3.5 py-2.5 rounded-xl text-base font-medium text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800/60 transition-colors font-sans"
-              >
-                Blogs
-              </Link>
-              <Link
-                href="/contact"
-                onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center px-3.5 py-2.5 rounded-xl text-base font-medium text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800/60 transition-colors font-sans"
-              >
-                Contact
-              </Link>
-              <div className="border-t border-zinc-200 dark:border-zinc-800 my-1" />
+              {NAV_LINKS.map(({ href, label }) => {
+                const isActive = pathname === href || pathname.startsWith(`${href}/`);
+                return (
+                  <Link
+                    key={href}
+                    href={href}
+                    onClick={() => setMobileMenuOpen(false)}
+                    aria-current={isActive ? "page" : undefined}
+                    className={`flex items-center px-3.5 py-2.5 rounded-xl text-base transition-colors font-sans ${
+                      isActive
+                        ? "bg-accent text-accent-foreground font-semibold"
+                        : "font-medium text-foreground/70 hover:text-foreground hover:bg-foreground/5"
+                    }`}
+                  >
+                    {label}
+                  </Link>
+                );
+              })}
+              <div className="border-t border-foreground/15 my-1" />
             </>
           )}
 
@@ -156,9 +149,9 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
-              className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-base font-medium text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800/60 transition-colors font-sans"
+              className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-base font-medium text-foreground/70 hover:text-foreground hover:bg-foreground/5 transition-colors font-sans"
             >
-              <FaFileAlt size={16} className="text-zinc-500" />
+              <FaFileAlt size={16} className="text-foreground/60" />
               Resume
             </a>
             <a
@@ -166,9 +159,9 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
-              className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-base font-medium text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800/60 transition-colors font-sans"
+              className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-base font-medium text-foreground/70 hover:text-foreground hover:bg-foreground/5 transition-colors font-sans"
             >
-              <FaGithub size={16} className="text-zinc-500" />
+              <FaGithub size={16} className="text-foreground/60" />
               GitHub
             </a>
             <a
@@ -176,9 +169,9 @@ export function Header() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => setMobileMenuOpen(false)}
-              className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-base font-medium text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-zinc-800/60 transition-colors font-sans"
+              className="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-base font-medium text-foreground/70 hover:text-foreground hover:bg-foreground/5 transition-colors font-sans"
             >
-              <FaLinkedin size={16} className="text-zinc-500" />
+              <FaLinkedin size={16} className="text-foreground/60" />
               LinkedIn
             </a>
           </div>

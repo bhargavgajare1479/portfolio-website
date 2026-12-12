@@ -19,10 +19,10 @@ export default async function Image() {
           flexDirection: "column",
           justifyContent: "space-between",
           padding: "64px 80px",
-          backgroundColor: "#09090b",
+          backgroundColor: "#08090b",
           backgroundImage:
-            "radial-gradient(circle at 20% 20%, #27272a 0%, transparent 45%), radial-gradient(circle at 80% 80%, #1c1917 0%, transparent 45%)",
-          color: "#ffffff",
+            "radial-gradient(circle at 20% 20%, rgba(205, 242, 43, 0.08) 0%, transparent 45%), radial-gradient(circle at 80% 80%, rgba(250, 248, 243, 0.05) 0%, transparent 45%)",
+          color: "#faf8f3",
         }}
       >
         {/* Top Header Badge */}
@@ -35,11 +35,11 @@ export default async function Image() {
               width: 56,
               height: 56,
               borderRadius: 16,
-              backgroundColor: "#18181b",
-              border: "1px solid #3f3f46",
+              backgroundColor: "#111317",
+              border: "1px solid rgba(205, 242, 43, 0.5)",
               fontSize: 24,
               fontWeight: 800,
-              color: "#ffffff",
+              color: "#cdf22b",
             }}
           >
             BG
@@ -48,15 +48,24 @@ export default async function Image() {
             style={{
               display: "flex",
               alignItems: "center",
+              gap: 10,
               padding: "10px 22px",
               borderRadius: 9999,
-              backgroundColor: "#18181b",
-              border: "1px solid #27272a",
+              backgroundColor: "#111317",
+              border: "1px solid rgba(250, 248, 243, 0.14)",
               fontSize: 16,
               fontWeight: 600,
-              color: "#a1a1aa",
+              color: "rgba(250, 248, 243, 0.75)",
             }}
           >
+            <div
+              style={{
+                width: 8,
+                height: 8,
+                borderRadius: 9999,
+                backgroundColor: "#cdf22b",
+              }}
+            />
             Portfolio & Systems Architecture
           </div>
         </div>
@@ -68,7 +77,7 @@ export default async function Image() {
               fontSize: 68,
               fontWeight: 800,
               letterSpacing: "-0.03em",
-              color: "#ffffff",
+              color: "#faf8f3",
               lineHeight: 1.1,
             }}
           >
@@ -78,7 +87,7 @@ export default async function Image() {
             style={{
               fontSize: 28,
               fontWeight: 500,
-              color: "#a1a1aa",
+              color: "rgba(250, 248, 243, 0.72)",
               lineHeight: 1.4,
               maxWidth: 960,
             }}
@@ -93,7 +102,7 @@ export default async function Image() {
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
-            borderTop: "1px solid #27272a",
+            borderTop: "1px solid rgba(250, 248, 243, 0.14)",
             paddingTop: 30,
           }}
         >
@@ -105,11 +114,11 @@ export default async function Image() {
                   style={{
                     padding: "8px 18px",
                     borderRadius: 9999,
-                    backgroundColor: "#18181b",
-                    border: "1px solid #27272a",
+                    backgroundColor: "rgba(250, 248, 243, 0.06)",
+                    border: "1px solid rgba(250, 248, 243, 0.12)",
                     fontSize: 15,
                     fontWeight: 600,
-                    color: "#d4d4d8",
+                    color: "#faf8f3",
                   }}
                 >
                   {tag}
@@ -117,7 +126,7 @@ export default async function Image() {
               )
             )}
           </div>
-          <div style={{ fontSize: 18, fontWeight: 700, color: "#71717a" }}>
+          <div style={{ fontSize: 18, fontWeight: 700, color: "#cdf22b" }}>
             {SITE_HOSTNAME}
           </div>
         </div>

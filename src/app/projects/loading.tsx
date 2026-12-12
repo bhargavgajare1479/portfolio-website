@@ -9,7 +9,7 @@ export default function ProjectsLoading() {
 
       <div className="w-full space-y-16">
         {[1, 2, 3].map((i) => (
-          <div key={i} className="border-t border-zinc-200 dark:border-zinc-800 pt-12 first:border-t-0 first:pt-0 space-y-6">
+          <div key={i} className="border-t border-foreground/15 pt-12 first:border-t-0 first:pt-0 space-y-6">
             <div className="flex items-center justify-between">
               <Skeleton className="h-10 w-64" />
               <div className="flex gap-2">
